@@ -1,0 +1,144 @@
+/* Reset and base layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Background and layout */
+body {
+  background-color: #f2f2f2; /* light grey background */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App container */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Header styling */
+header {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #333333;
+}
+
+header button {
+  background-color: #e63946;
+  color: #ffffff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+header button:hover {
+  background-color: #d62828;
+}
+
+/* Center card container for Login / Signup / Home */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Card styling */
+.card {
+  background-color: #ffffff;
+  width: 380px;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #222222;
+}
+
+.card p {
+  color: #555555;
+}
+
+/* Input styling */
+.card input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.card input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.2);
+}
+
+/* Buttons */
+.card button {
+  width: 100%;
+  background-color: #0077ff;
+  color: white;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.card button:hover {
+  background-color: #005fcc;
+}
+
+/* Text links */
+.card a {
+  color: #0077ff;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.card a:hover {
+  color: #005fcc;
+}
+
+/* Error messages */
+.error {
+  color: #e63946;
+  margin-bottom: 0.75rem;
+}
+
+/* Home page text */
+.home {
+  text-align: center;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
