@@ -4,7 +4,7 @@ import Header from "./Components/Header";
 import Login from "./Routes/Login";
 import Signup from "./Routes/Signup";
 import Home from "./Routes/Home";
-import ProtectedRoute from "./Routes/ProtectedRoute"; // <- Singular!
+import ProtectedRoute from "./Routes/ProtectedRoute"; 
 
 export default function App() {
   return (
